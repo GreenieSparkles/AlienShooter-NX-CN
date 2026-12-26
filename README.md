@@ -5,13 +5,14 @@
 > 本仓库是 **[Bonanno1234/AlienShooter-NX](https://github.com/Bonanno1234/AlienShooter-NX)** 的**中文汉化 fork**，分支 `cn-localization`。  
 > 上游原项目作者：**Bonanno1234（Bonano）**；中文汉化 / 整合：**一个没有人看的UP主**（B站 UID 122607497）。
 
-## Release 附件（汉化文件）—— 不含完整游戏文件
+## Release 附件（NRO / NSP + 汉化文件）
 
-Release 只附上**汉化改动过的游戏文件**（字库 / 文本 / 启动图），**不包含任何完整游戏数据**（不含关卡、音频、模型、原版贴图，也不含 NRO / NSP）。
+Release 包含**中文版 NRO / NSP** 和**汉化改动过的游戏文件**（字库 / 文本 / 启动图），**不包含任何完整游戏数据**（不含关卡、音频、模型、原版贴图）。
 
-- 附件：`AlienShooter-NX-CN-localized-game-files.zip`
-- 内容：`fontcn/`（3 个 960 帧中文字库）、`text_zh/`（strings.ini + Text/）、`localized_game_files/vid/game_logo.bmp`
-- 用法：自备原版《孤胆枪手》PC 游戏数据，把附件按相对路径覆盖到 `switch\alienshooter\data\`（`data\fontcn\`、`data\Text\`、`data\strings.ini`、`data\Vid\game_logo.bmp`），即可得到与中文整合包相同的汉化效果。
+- `AlienShooter.nro` — 中文版 NRO（hbmenu 运行版）
+- `AlienShooter-NX-CN.nsp` — 中文版安装包 NSP
+- `AlienShooter-NX-CN-localized-game-files.zip` — 汉化改动过的游戏文件（fontcn/、text_zh/、localized_game_files/vid/game_logo.bmp）
+- 用法：自备原版《孤胆枪手》PC 游戏数据（`switch\alienshooter\data\`），把 zip 里的文件按相对路径覆盖进去，再放上 NRO（或用 NSP 启动），即可得到与中文整合包相同的汉化效果。
 - 完整清单（大小 / SHA-256）：[LOCALIZED_GAME_FILES.md](LOCALIZED_GAME_FILES.md)
 
 ---
