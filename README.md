@@ -2,8 +2,10 @@
 
 # AlienShooter-NX 中文汉化版（Nintendo Switch）
 
-> 本仓库是 **[Bonanno1234/AlienShooter-NX](https://github.com/Bonanno1234/AlienShooter-NX)** 的**中文汉化 fork**，分支 `cn-localization`。  
-> 上游原项目作者：**Bonanno1234（Bonano）**；中文汉化 / 整合：**一个没有人看的UP主**（B站 UID 122607497）。
+> 本仓库是 **[HaoJun0823/AlienShooterCHS](https://github.com/HaoJun0823/AlienShooterCHS)** 的 **fork**，分支 `cn-localization`。  
+> PC 汉化源码 / 文本 / 原始中文字库素材来自 **[@HaoJun0823](https://github.com/HaoJun0823)**：<https://github.com/HaoJun0823/AlienShooterCHS/releases/>  
+> Switch 移植原项目：**[Bonanno1234/AlienShooter-NX](https://github.com/Bonanno1234/AlienShooter-NX)**（原作者 **Bonanno1234 / Bonano**）。  
+> 中文汉化 / 整合：**一个没有人看的UP主**（就是本仓库作者 **GreenieSparkles**，B站 UID 122607497）。
 
 ## Release 附件（NRO / NSP + 汉化文件）
 
@@ -21,7 +23,7 @@ Release 包含**中文版 NRO / NSP** 和**汉化改动过的游戏文件**（�
 本体：**《孤胆枪手》（Alien Shooter）** Switch 移植版中文整合  
 版本：**1.0**（整合包版本，不是游戏版本）  
 原项目：<https://github.com/Bonanno1234/AlienShooter-NX>  
-汉化补丁来源：兰德里奥_HaoJun0823：<https://www.bilibili.com/video/BV1SWHa6aEXk>  
+汉化补丁来源：兰德里奥_HaoJun0823（GitHub [@HaoJun0823](https://github.com/HaoJun0823)）：<https://www.bilibili.com/video/BV1SWHa6aEXk> ｜ PC 汉化开源：<https://github.com/HaoJun0823/AlienShooterCHS/releases/>  
 更新时间：**2026-12-26**
 
 > 本包为民间整合版，非官方。  
@@ -36,7 +38,7 @@ Release 包含**中文版 NRO / NSP** 和**汉化改动过的游戏文件**（�
 | 游戏本体 / 版权 | **Sigma Team / Alien Shooter 原权利方** |
 | Switch 移植原项目 | **AlienShooter-NX**：<https://github.com/Bonanno1234/AlienShooter-NX> |
 | 原项目作者 | **Bonanno1234（Bonano）** |
-| 汉化补丁来源 | **兰德里奥_HaoJun0823**：<https://www.bilibili.com/video/BV1SWHa6aEXk> |
+| 汉化补丁来源 | **兰德里奥_HaoJun0823**：<https://www.bilibili.com/video/BV1SWHa6aEXk> | ｜ PC 汉化开源：<https://github.com/HaoJun0823/AlienShooterCHS/releases/>
 | NRO 中文识别 / 960 帧字库 / UI 与字体放大 / NRO、NSP 制作 / 图标 / 启动图 / 文档 | **一个没有人看的UP主**（SWTCH整合，B站 UID 122607497） |
 
 补充说明：
