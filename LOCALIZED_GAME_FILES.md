@@ -10,7 +10,7 @@
 
 ## 被替换的文本（65 个 Text 文件 + strings.ini）
 
-- `strings.ini` — 2,663 B — `563d2624bf58afd24025836855356ccddc49d75152a575062dd27e3e437a1bba`
+- `strings.ini` — 2649 B — `949f2d50a8d20d92510056ac911d229cdd64a5cf4c9092f795a47b2164c24087`
 - `Text/addon2end_03.txt`
 - `Text/addon2level_01.txt`
 - `Text/addon2level_02.txt`

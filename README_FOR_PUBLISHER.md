@@ -92,3 +92,9 @@ PRE_PUBLISH_CHECKLIST.md 发布前检查
   - 本包改动者（一个没有人看的UP主）
 - 仓库包含本次交接中的源码改动、可再分发工具/字体（确认许可后）以及 `release/` 中的最终 NRO/NSP；原版游戏数据继续排除。
 
+
+
+## 2026-12-27 新增
+
+- `text_zh/strings.ini` 按键提示适配（A / ZL / Y / 活下去）；详见 `CONTROLS_SWITCH.md`
+- `docs_from_release/` 同步当前发布说明
